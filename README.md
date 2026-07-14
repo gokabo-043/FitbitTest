@@ -4,6 +4,8 @@
 
 |ファイル名            |内容                                                                   |
 |:---------------------|:----------------------------------------------------------------------|
+|fitbit_daily-resting-heart-rate.py         |安静時心拍数データを一括読み込みサンプルコード    |
+|fitbit_daily-resting-heart-rate_json_csv.py|安静時心拍数データjson→tsv変換                   |
 |fitbit_health.py      |FitbitクラウドデータをGoogle Health APIを使用して読み込むサンプルコード|
 |fitbit_grpc_restapi.py|Google Health API - REST APIテストサンプルコード                       |
 |fitbit_discovery.py   |Google Health API - Discovery APIテストサンプルコード                  |
@@ -12,6 +14,8 @@
 - 必要なpythonライブラリ
   - pip install google-api-python-client
   - pip install grpcio grpcio-tools google-auth-oauthlib
+
+- クライアントシークレットはclient_secret.jsonとしてダウンロード
 
 
 ## データタイプ
